@@ -218,19 +218,35 @@ EJS          13 mins               █░░░░░░░░░░░░░░
 
 <table align="center">
 <tr>
-<td align="center" width="33%">
+<td align="center" width="50%" colspan="3">
+  <h3>🩸 <a href="https://sukrify.com">Sukrify</a></h3>
+  <sub>Free, ad-free web app for people with diabetes to log blood-sugar readings — manually or from a photo of the meter — see trends, and share reports with their doctor via link, QR code or PDF.</sub><br/><br/>
+  <img src="https://img.shields.io/badge/Status-Live-2ea44f?style=flat-square&labelColor=20232a" alt="Live" />
+  <a href="https://sukrify.com"><img src="https://img.shields.io/badge/%F0%9F%8C%90_Website-sukrify.com-f22b43?style=flat-square&labelColor=20232a" alt="sukrify.com" /></a>
+  <a href="https://github.com/omar00050/sukrify"><img src="https://img.shields.io/badge/Repo-GitHub-181717?style=flat-square&logo=github&labelColor=20232a" alt="Repo" /></a>
+</td>
+<td align="center" width="50%" colspan="3">
+  <h3>🚀 <a href="https://easy-devops.devxor.team">Easy DevOps</a></h3>
+  <sub>Open-source CLI & web dashboard to manage Nginx, SSL certificates (Let's Encrypt, wildcard, auto-renew), domains & reverse proxies, and Node.js versions on Linux and Windows servers.</sub><br/><br/>
+  <img src="https://img.shields.io/badge/Status-Live-2ea44f?style=flat-square&labelColor=20232a" alt="Live" />
+  <a href="https://easy-devops.devxor.team"><img src="https://img.shields.io/badge/%F0%9F%8C%90_Website-easy--devops.devxor.team-f22b43?style=flat-square&labelColor=20232a" alt="easy-devops.devxor.team" /></a>
+  <a href="https://github.com/DevXor-Team/easy-devops"><img src="https://img.shields.io/badge/Repo-GitHub-181717?style=flat-square&logo=github&labelColor=20232a" alt="Repo" /></a>
+</td>
+</tr>
+<tr>
+<td align="center" width="33%" colspan="2">
   <h3>⚙️</h3>
   <b>DevXor-v5</b><br/>
   <sub>The next version of DevXor — currently in active development</sub><br/><br/>
   <img src="https://img.shields.io/badge/Status-In_Progress-f22b43?style=flat-square&labelColor=20232a" alt="In progress" />
 </td>
-<td align="center" width="33%">
+<td align="center" width="33%" colspan="2">
   <h3>🧩</h3>
   <b><a href="https://github.com/omar00050/DevXorHandler">DevXorHandler</a></b><br/>
   <sub>Command & event handler for Discord bots</sub><br/><br/>
   <img src="https://img.shields.io/badge/Status-Maintained-2ea44f?style=flat-square&labelColor=20232a" alt="Maintained" />
 </td>
-<td align="center" width="33%">
+<td align="center" width="33%" colspan="2">
   <h3>📻</h3>
   <b><a href="https://github.com/omar00050/quran_radio">quran_radio</a></b><br/>
   <sub>Quran radio streaming project</sub><br/><br/>
@@ -256,14 +272,32 @@ EJS          13 mins               █░░░░░░░░░░░░░░
 
 ## 🚀 Featured Projects
 
-<p align="center">
+<table align="center">
+<tr>
+<td align="center" width="50%">
+  <a href="https://sukrify.com">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=omar00050&repo=sukrify&theme=react&hide_border=true&bg_color=20232a&title_color=f22b43" alt="sukrify" />
+  </a>
+</td>
+<td align="center" width="50%">
+  <a href="https://easy-devops.devxor.team">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=DevXor-Team&repo=easy-devops&theme=react&hide_border=true&bg_color=20232a&title_color=f22b43" alt="easy-devops" />
+  </a>
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
   <a href="https://github.com/omar00050/DevXorHandler">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=omar00050&repo=DevXorHandler&theme=react&hide_border=true&bg_color=20232a&title_color=f22b43" alt="DevXorHandler" />
   </a>
+</td>
+<td align="center" width="50%">
   <a href="https://github.com/omar00050/quran_radio">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=omar00050&repo=quran_radio&theme=react&hide_border=true&bg_color=20232a&title_color=f22b43" alt="quran_radio" />
   </a>
-</p>
+</td>
+</tr>
+</table>
 
 ---
 
