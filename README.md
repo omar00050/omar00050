@@ -28,7 +28,7 @@
 <tr>
 <td width="60%" valign="top">
 
-I'm **Omar**, a **23-year-old Full-Stack Developer** from **Egypt 🇪🇬** focused on **backend systems and scalable web platforms**.
+I'm **Omar**, a **24-year-old Full-Stack Developer** from **Egypt 🇪🇬** focused on **backend systems and scalable web platforms**.
 
 - 🏗️ I design and build **backend systems & microservices** with **Node.js** — clean architecture, APIs and services that scale.
 - 🌐 I build **full web platforms** end-to-end, from dashboards and internal systems to **e-commerce stores**.
