@@ -260,12 +260,12 @@ EJS          13 mins               █░░░░░░░░░░░░░░
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. ⬆️ Pushed to [omar00050/easy-devops](https://github.com/omar00050/easy-devops) <sub>· Dec 16</sub>
-2. 🍴 Forked [Zeyad97/EGGamesDB](https://github.com/Zeyad97/EGGamesDB) <sub>· Dec 10</sub>
-3. ⭐ Starred [Zeyad97/EGGamesDB](https://github.com/Zeyad97/EGGamesDB) <sub>· Dec 10</sub>
-4. 🌿 Created branch `main` in [clearsourcetranslation/IT_APP](https://github.com/clearsourcetranslation/IT_APP) <sub>· Dec 9</sub>
-5. 🚀 Released [1.4.0](https://github.com/clearsourcetranslation/IT_APP/releases/tag/1.4.0) in [clearsourcetranslation/IT_APP](https://github.com/clearsourcetranslation/IT_APP) <sub>· Dec 9</sub>
-6. ⭐ Starred [roundcube/roundcubemail](https://github.com/roundcube/roundcubemail) <sub>· Dec 9</sub>
+1. 🚀 Released [v1.9.1](https://github.com/clearsourcetranslation/desktopapp/releases/tag/v1.9.1) in [clearsourcetranslation/desktopapp](https://github.com/clearsourcetranslation/desktopapp) <sub>· Dec 18</sub>
+2. 🚀 Released [v1.9.0](https://github.com/clearsourcetranslation/desktopapp/releases/tag/v1.9.0) in [clearsourcetranslation/desktopapp](https://github.com/clearsourcetranslation/desktopapp) <sub>· Dec 18</sub>
+3. ⬆️ Pushed to [omar00050/easy-devops](https://github.com/omar00050/easy-devops) <sub>· Dec 16</sub>
+4. 🍴 Forked [Zeyad97/EGGamesDB](https://github.com/Zeyad97/EGGamesDB) <sub>· Dec 10</sub>
+5. ⭐ Starred [Zeyad97/EGGamesDB](https://github.com/Zeyad97/EGGamesDB) <sub>· Dec 10</sub>
+6. 🌿 Created branch `main` in [clearsourcetranslation/IT_APP](https://github.com/clearsourcetranslation/IT_APP) <sub>· Dec 9</sub>
 <!--END_SECTION:activity-->
 
 ---
