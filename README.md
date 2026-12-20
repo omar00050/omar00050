@@ -260,12 +260,12 @@ EJS          13 mins               █░░░░░░░░░░░░░░
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. ⬆️ Pushed to [omar00050/easy-devops](https://github.com/omar00050/easy-devops) <sub>· Dec 18</sub>
-2. 🚀 Released [v2.0.0](https://github.com/clearsourcetranslation/desktopapp/releases/tag/v2.0.0) in [clearsourcetranslation/desktopapp](https://github.com/clearsourcetranslation/desktopapp) <sub>· Dec 19</sub>
-3. 🚀 Released [v1.9.1](https://github.com/clearsourcetranslation/desktopapp/releases/tag/v1.9.1) in [clearsourcetranslation/desktopapp](https://github.com/clearsourcetranslation/desktopapp) <sub>· Dec 18</sub>
-4. 🚀 Released [v1.9.0](https://github.com/clearsourcetranslation/desktopapp/releases/tag/v1.9.0) in [clearsourcetranslation/desktopapp](https://github.com/clearsourcetranslation/desktopapp) <sub>· Dec 18</sub>
-5. ⬆️ Pushed to [omar00050/easy-devops](https://github.com/omar00050/easy-devops) <sub>· Dec 16</sub>
-6. 🍴 Forked [Zeyad97/EGGamesDB](https://github.com/Zeyad97/EGGamesDB) <sub>· Dec 10</sub>
+1. ⬆️ Pushed to [omar00050/easy-devops-docs](https://github.com/omar00050/easy-devops-docs) <sub>· Dec 18</sub>
+2. ⬆️ Pushed to [omar00050/easy-devops](https://github.com/omar00050/easy-devops) <sub>· Dec 18</sub>
+3. 🚀 Released [v2.0.0](https://github.com/clearsourcetranslation/desktopapp/releases/tag/v2.0.0) in [clearsourcetranslation/desktopapp](https://github.com/clearsourcetranslation/desktopapp) <sub>· Dec 19</sub>
+4. 🚀 Released [v1.9.1](https://github.com/clearsourcetranslation/desktopapp/releases/tag/v1.9.1) in [clearsourcetranslation/desktopapp](https://github.com/clearsourcetranslation/desktopapp) <sub>· Dec 18</sub>
+5. 🚀 Released [v1.9.0](https://github.com/clearsourcetranslation/desktopapp/releases/tag/v1.9.0) in [clearsourcetranslation/desktopapp](https://github.com/clearsourcetranslation/desktopapp) <sub>· Dec 18</sub>
+6. ⬆️ Pushed to [omar00050/easy-devops](https://github.com/omar00050/easy-devops) <sub>· Dec 16</sub>
 <!--END_SECTION:activity-->
 
 ---
