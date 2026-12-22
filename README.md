@@ -260,12 +260,12 @@ EJS          13 mins               █░░░░░░░░░░░░░░
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. ⬆️ Pushed to [omar00050/easy-devops-docs](https://github.com/omar00050/easy-devops-docs) <sub>· Dec 20</sub>
-2. ⬆️ Pushed to [omar00050/easy-devops](https://github.com/omar00050/easy-devops) <sub>· Dec 20</sub>
-3. 🚀 Released [v2.0.7](https://github.com/clearsourcetranslation/desktopapp/releases/tag/v2.0.7) in [clearsourcetranslation/desktopapp](https://github.com/clearsourcetranslation/desktopapp) <sub>· Dec 21</sub>
-4. ⬆️ Pushed to [omar00050/easy-devops](https://github.com/omar00050/easy-devops) <sub>· Dec 20</sub>
-5. 🚀 Released [v2.0.6](https://github.com/clearsourcetranslation/desktopapp/releases/tag/v2.0.6) in [clearsourcetranslation/desktopapp](https://github.com/clearsourcetranslation/desktopapp) <sub>· Dec 21</sub>
-6. 🚀 Released [v2.0.5](https://github.com/clearsourcetranslation/desktopapp/releases/tag/v2.0.5) in [clearsourcetranslation/desktopapp](https://github.com/clearsourcetranslation/desktopapp) <sub>· Dec 21</sub>
+1. 🚀 Released [v2.1.0](https://github.com/clearsourcetranslation/desktopapp/releases/tag/v2.1.0) in [clearsourcetranslation/desktopapp](https://github.com/clearsourcetranslation/desktopapp) <sub>· Dec 22</sub>
+2. ⬆️ Pushed to [omar00050/easy-devops-docs](https://github.com/omar00050/easy-devops-docs) <sub>· Dec 20</sub>
+3. ⬆️ Pushed to [omar00050/easy-devops](https://github.com/omar00050/easy-devops) <sub>· Dec 20</sub>
+4. 🚀 Released [v2.0.7](https://github.com/clearsourcetranslation/desktopapp/releases/tag/v2.0.7) in [clearsourcetranslation/desktopapp](https://github.com/clearsourcetranslation/desktopapp) <sub>· Dec 21</sub>
+5. ⬆️ Pushed to [omar00050/easy-devops](https://github.com/omar00050/easy-devops) <sub>· Dec 20</sub>
+6. 🚀 Released [v2.0.6](https://github.com/clearsourcetranslation/desktopapp/releases/tag/v2.0.6) in [clearsourcetranslation/desktopapp](https://github.com/clearsourcetranslation/desktopapp) <sub>· Dec 21</sub>
 <!--END_SECTION:activity-->
 
 ---
