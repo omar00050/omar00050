@@ -260,12 +260,12 @@ EJS          13 mins               █░░░░░░░░░░░░░░
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. ⬆️ Pushed to [omar00050/easy-devops](https://github.com/omar00050/easy-devops) <sub>· Dec 22</sub>
-2. 🚀 Released [v2.2.0](https://github.com/clearsourcetranslation/desktopapp/releases/tag/v2.2.0) in [clearsourcetranslation/desktopapp](https://github.com/clearsourcetranslation/desktopapp) <sub>· Dec 23</sub>
-3. 🚀 Released [v2.1.0](https://github.com/clearsourcetranslation/desktopapp/releases/tag/v2.1.0) in [clearsourcetranslation/desktopapp](https://github.com/clearsourcetranslation/desktopapp) <sub>· Dec 22</sub>
-4. ⬆️ Pushed to [omar00050/easy-devops-docs](https://github.com/omar00050/easy-devops-docs) <sub>· Dec 20</sub>
-5. ⬆️ Pushed to [omar00050/easy-devops](https://github.com/omar00050/easy-devops) <sub>· Dec 20</sub>
-6. 🚀 Released [v2.0.7](https://github.com/clearsourcetranslation/desktopapp/releases/tag/v2.0.7) in [clearsourcetranslation/desktopapp](https://github.com/clearsourcetranslation/desktopapp) <sub>· Dec 21</sub>
+1. 🚀 Released [v2.2.4](https://github.com/clearsourcetranslation/desktopapp/releases/tag/v2.2.4) in [clearsourcetranslation/desktopapp](https://github.com/clearsourcetranslation/desktopapp) <sub>· Dec 23</sub>
+2. 🚀 Released [v2.2.3](https://github.com/clearsourcetranslation/desktopapp/releases/tag/v2.2.3) in [clearsourcetranslation/desktopapp](https://github.com/clearsourcetranslation/desktopapp) <sub>· Dec 23</sub>
+3. 🚀 Released [v2.2.2](https://github.com/clearsourcetranslation/desktopapp/releases/tag/v2.2.2) in [clearsourcetranslation/desktopapp](https://github.com/clearsourcetranslation/desktopapp) <sub>· Dec 23</sub>
+4. 🚀 Released [v2.2.1](https://github.com/clearsourcetranslation/desktopapp/releases/tag/v2.2.1) in [clearsourcetranslation/desktopapp](https://github.com/clearsourcetranslation/desktopapp) <sub>· Dec 23</sub>
+5. ⬆️ Pushed to [omar00050/easy-devops](https://github.com/omar00050/easy-devops) <sub>· Dec 22</sub>
+6. 🚀 Released [v2.2.0](https://github.com/clearsourcetranslation/desktopapp/releases/tag/v2.2.0) in [clearsourcetranslation/desktopapp](https://github.com/clearsourcetranslation/desktopapp) <sub>· Dec 23</sub>
 <!--END_SECTION:activity-->
 
 ---
